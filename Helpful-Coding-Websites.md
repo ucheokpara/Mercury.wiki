@@ -1,8 +1,12 @@
 The following websites are useful for preparing for coding interviews:
 1. https://projecteuler.net/
-1. http://www.spoj.com/
-1. http://codeforces.com/
-1. http://train.usaco.org/usacogate
+
+2. http://www.spoj.com/
+
+3. http://codeforces.com/
+
+4. http://train.usaco.org/usacogate
+
 
 These will help in researching companies and programming practice:
 1. https://www.glassdoor.com/index.htm
